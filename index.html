@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO básico ===== -->
+  <title>Automatización de cotizaciones para pymes | Sebastián González</title>
+  <meta name="description" content="Deja de hacer cotizaciones a mano. Llenas los datos del cliente y los productos, y el programa genera la cotización en PDF con tu logo e IVA calculado, en segundos. Para ferreterías y pymes en Chile.">
+  <meta name="author" content="Sebastián González">
+  <meta name="theme-color" content="#0F2A47">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!--
+    ===== Vista previa al compartir (WhatsApp, Facebook, LinkedIn) =====
+    IMPORTANTE: cuando publiques en GitHub Pages, reemplaza
+    "sebagonza324-glitch" por tu usuario de GitHub en las 3 líneas que dicen https://sebagonza324-glitch...
+    WhatsApp necesita la dirección completa de la imagen para mostrar la vista previa.
+  -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Automatización de cotizaciones">
+  <meta property="og:title" content="¿Sigues haciendo cotizaciones a mano?">
+  <meta property="og:description" content="De Excel a cotización en PDF en segundos: con tu logo, IVA calculado y sin errores. Para ferreterías y pymes en Chile.">
+  <meta property="og:url" content="https://sebagonza324-glitch.github.io/cotizaciones/">
+  <meta property="og:image" content="https://sebagonza324-glitch.github.io/cotizaciones/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cotización en PDF generada automáticamente">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://sebagonza324-glitch.github.io/cotizaciones/">
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== Encabezado ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ir al inicio">
+        <img src="assets/favicon.svg" alt="" width="34" height="34">
+        <span>Automatización<br><strong>de cotizaciones</strong></span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu">
+        <a href="#antes-despues">Antes y después</a>
+        <a href="#demo">Cómo se ve</a>
+        <a href="#servicios">Otros servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20interesa%20automatizar%20mis%20cotizaciones" class="btn btn-wsp btn-sm" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Para ferreterías y pymes que cotizan</p>
+          <h1>¿Sigues haciendo cotizaciones a mano?</h1>
+          <p class="lead">
+            Escribes los datos del cliente, eliges los productos y el programa arma la cotización en PDF:
+            con tu logo, el IVA calculado y lista para enviar o imprimir. <strong>Lo que hoy te toma varios minutos, ahora sale en segundos.</strong>
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20interesa%20automatizar%20mis%20cotizaciones" class="btn btn-wsp btn-lg" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-wsp"></use></svg>
+              Escríbeme por WhatsApp
+            </a>
+            <a href="#demo" class="btn btn-ghost btn-lg">Ver cómo funciona</a>
+          </div>
+          <ul class="hero-points">
+            <li>Funciona con Excel, que ya conoces</li>
+            <li>Te lo instalo y te enseño a usarlo</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="doc-card">
+            <img src="assets/captura-pdf.png" alt="Ejemplo de cotización en PDF generada por el programa, con logo, tabla de productos y total con IVA" width="980" height="910">
+          </figure>
+          <div class="chip chip-time">
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+            Lista en segundos
+          </div>
+          <div class="chip chip-ok">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+            Neto + IVA = total, siempre cuadra
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Antes vs después ===== -->
+    <section class="section" id="antes-despues">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Antes y después</p>
+          <h2>La misma cotización, con mucho menos trabajo</h2>
+        </header>
+
+        <div class="compare">
+          <article class="compare-card before">
+            <div class="compare-top">
+              <span class="tag tag-before">Hoy, a mano</span>
+              <p class="compare-time">Varios minutos <small>por cotización</small></p>
+            </div>
+            <ul class="compare-list">
+              <li>Buscas cada precio en la lista y lo copias uno por uno</li>
+              <li>Sacas el neto y el IVA con calculadora</li>
+              <li>Un RUT o un código mal escrito se descubre cuando el cliente reclama</li>
+              <li>Después de cada venta, actualizas el stock a mano</li>
+              <li>Cada cotización queda con un formato distinto</li>
+            </ul>
+          </article>
+
+          <div class="compare-arrow" aria-hidden="true">
+            <svg class="icon"><use href="#i-arrow"></use></svg>
+          </div>
+
+          <article class="compare-card after">
+            <div class="compare-top">
+              <span class="tag tag-after">Con el programa</span>
+              <p class="compare-time">Unos segundos <small>por cotización</small></p>
+            </div>
+            <ul class="compare-list">
+              <li>Eliges el producto de una lista y el precio aparece solo</li>
+              <li>Neto, IVA y total se calculan solos y siempre cuadran</li>
+              <li>El programa revisa los datos y te dice qué corregir antes de enviar</li>
+              <li>Cuando el cliente acepta, el stock se descuenta solo</li>
+              <li>Todas salen iguales, con tu logo y tus condiciones de pago</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Demo ===== -->
+    <section class="section section-alt" id="demo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Cómo se ve</p>
+          <h2>Míralo funcionando</h2>
+          <p>Un programa simple, con dos pestañas. Se abre con doble clic, como cualquier otro.</p>
+        </header>
+
+        <!--
+          VIDEO O GIF DE DEMOSTRACIÓN
+          Reemplaza el archivo assets/demo.gif por tu propio GIF (mismo nombre).
+          Si prefieres un video .mp4, cambia la etiqueta <img> por:
+          <video src="assets/demo.mp4" autoplay muted loop playsinline width="1200" height="750"></video>
+        -->
+        <div class="demo-frame">
+          <div class="demo-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/demo.gif" alt="Demostración del programa generando una cotización en PDF" width="1200" height="750" loading="lazy">
+        </div>
+
+        <div class="shots">
+          <figure class="shot">
+            <button class="shot-img" data-full="assets/captura-formulario.png" aria-label="Ampliar captura: completa solo lo del cliente">
+              <img src="assets/captura-formulario.png" alt="Pantalla del programa para crear una nueva cotización: datos del cliente y lista de productos con total" width="1040" height="760" loading="lazy">
+              <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+            </button>
+            <figcaption>
+              <span class="step-num">1</span>
+              <h3>Completa solo lo del cliente</h3>
+              <p>Si el cliente ya te compró, sus datos se completan solos. Los productos salen de tu inventario y el programa te avisa si no hay stock suficiente.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <button class="shot-img" data-full="assets/captura-pdf.png" aria-label="Ampliar captura: el PDF sale listo para enviar">
+              <img src="assets/captura-pdf.png" alt="Cotización en PDF con logo de la empresa, detalle de productos, IVA y condiciones de pago" width="980" height="910" loading="lazy">
+              <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+            </button>
+            <figcaption>
+              <span class="step-num">2</span>
+              <h3>El PDF sale listo para enviar</h3>
+              <p>Con tu logo, los datos de tu empresa, la fecha de validez, el IVA y tus condiciones de pago. No escribes nada a mano.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <button class="shot-img" data-full="assets/captura-errores.png" aria-label="Ampliar captura: revisa errores antes de generar">
+              <img src="assets/captura-errores.png" alt="Pantalla con el resumen de cotizaciones procesadas y la lista de errores encontrados, indicando dónde está cada uno" width="1040" height="760" loading="lazy">
+              <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+            </button>
+            <figcaption>
+              <span class="step-num">3</span>
+              <h3>Revisa los errores antes de enviar</h3>
+              <p>Un RUT mal escrito, un producto que no existe o que no tiene stock: el programa te dice qué está mal, dónde está y cómo arreglarlo.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="note">Las capturas usan datos de ejemplo. El programa se adapta a los productos, el logo y las condiciones de tu negocio.</p>
+      </div>
+    </section>
+
+    <!-- ===== 4. Beneficios ===== -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Beneficios</p>
+          <h2>Lo que ganas desde el primer día</h2>
+        </header>
+
+        <div class="cards cards-3">
+          <article class="card benefit">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></div>
+            <h3>Ahorras tiempo</h3>
+            <p>Lo que antes te tomaba varios minutos por cotización ahora sale en segundos. Ese tiempo lo usas para atender clientes y vender.</p>
+          </article>
+          <article class="card benefit">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+            <h3>Cero errores de cálculo</h3>
+            <p>Precios, neto, IVA y total salen siempre correctos. Y si falta un dato o hay algo mal escrito, el programa te avisa antes de enviar.</p>
+          </article>
+          <article class="card benefit">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></div>
+            <h3>Imagen profesional</h3>
+            <p>Todas tus cotizaciones salen ordenadas, con tu logo y el mismo formato. Tus clientes ven un negocio serio y confiable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Otros servicios ===== -->
+    <section class="section section-dark" id="servicios">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Otros servicios</p>
+          <h2>¿Hay otra tarea que te quita tiempo?</h2>
+          <p>También hago automatizaciones a la medida de tu negocio, usando las herramientas que ya tienes.</p>
+        </header>
+
+        <div class="cards cards-3">
+          <article class="card service">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></div>
+            <h3>Control de inventario</h3>
+            <p>Sabe qué tienes, qué se está acabando y qué se vendió, sin contar a mano ni actualizar varias planillas.</p>
+          </article>
+          <article class="card service">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-people"></use></svg></div>
+            <h3>Gestión de personal</h3>
+            <p>Turnos, asistencia y datos de tu equipo ordenados en un solo lugar, fáciles de revisar cuando los necesitas.</p>
+          </article>
+          <article class="card service">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-print"></use></svg></div>
+            <h3>Impresión automática de documentos</h3>
+            <p>Guías, etiquetas o comprobantes que se imprimen solos, sin abrir archivo por archivo.</p>
+          </article>
+        </div>
+
+        <div class="center">
+          <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20automatizar%20otra%20tarea%20de%20mi%20negocio" class="btn btn-light btn-lg" target="_blank" rel="noopener">Cuéntame qué necesitas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. Cómo funciona ===== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2>Tres pasos y listo</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-badge">1</span>
+            <h3>Me cuentas tu proceso</h3>
+            <p>Conversamos por WhatsApp o en persona. Me muestras cómo haces tus cotizaciones hoy y qué te gustaría mejorar.</p>
+          </li>
+          <li class="step">
+            <span class="step-badge">2</span>
+            <h3>Lo adapto a tu negocio</h3>
+            <p>Configuro el programa con tus productos, tu logo, tus precios y tus condiciones de pago.</p>
+          </li>
+          <li class="step">
+            <span class="step-badge">3</span>
+            <h3>Lo instalo y te enseño a usarlo</h3>
+            <p>Lo dejo funcionando en tu computador y te explico paso a paso, a ti y a tu equipo, hasta que lo usen con confianza.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 7. Contacto ===== -->
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contacto</p>
+          <h2>Conversemos sin compromiso</h2>
+          <p>Cuéntame qué hace tu negocio y cómo cotizas hoy. Te digo con honestidad si el programa te sirve y cómo quedaría.</p>
+
+          <div class="contact-buttons">
+            <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20interesa%20automatizar%20mis%20cotizaciones" class="btn btn-wsp btn-lg" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-wsp"></use></svg>
+              +56 9 7243 2307
+            </a>
+            <a href="mailto:sebastian.alejandro.gonzalez.225@gmail.com?subject=Quiero%20automatizar%20mis%20cotizaciones" class="btn btn-outline btn-lg">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+              Escríbeme un correo
+            </a>
+          </div>
+          <p class="contact-email">sebastian.alejandro.gonzalez.225@gmail.com</p>
+        </div>
+
+        <div class="form-card">
+          <!--
+            ===== FORMULARIO (Formspree) =====
+            ID DE FORMSPREE: es el código que va después de /f/ en la línea de abajo.
+            Para usar otro formulario de Formspree, cambia solo ese código.
+          -->
+          <form id="contact-form" action="https://formspree.io/f/mdegvlkj" method="POST" novalidate>
+            <h3>Déjame tus datos y te contacto</h3>
+
+            <div class="field">
+              <label for="nombre">Tu nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Ej: Juan Pérez">
+            </div>
+            <div class="field">
+              <label for="negocio">Nombre de tu negocio</label>
+              <input id="negocio" name="negocio" type="text" autocomplete="organization" required placeholder="Ej: Ferretería San José">
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono o WhatsApp</label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+56 9 1234 5678">
+            </div>
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame brevemente qué te gustaría automatizar"></textarea>
+            </div>
+
+            <!-- Campo oculto anti-spam: no lo borres -->
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_subject" value="Nuevo contacto desde la página de cotizaciones">
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar mensaje</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="form-success" hidden>
+            <div class="success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></div>
+            <h3>¡Gracias! Te contactaré pronto</h3>
+            <p>Recibí tus datos. Si es urgente, escríbeme directo por WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 8. Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Automatización de cotizaciones</strong>
+        <p>Sebastián González · Chile</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/56972432307" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:sebastian.alejandro.gonzalez.225@gmail.com">Correo</a>
+        <a href="#top">Volver arriba ↑</a>
+      </div>
+      <p class="copy">© <span id="year">2026</span> Sebastián González. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Botón flotante de WhatsApp ===== -->
+  <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20interesa%20automatizar%20mis%20cotizaciones" class="wsp-float" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-wsp"></use></svg>
+  </a>
+
+  <!-- ===== Visor de capturas ampliadas ===== -->
+  <dialog class="lightbox" id="lightbox" aria-label="Captura ampliada">
+    <button class="lightbox-close" aria-label="Cerrar">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <!-- ===== Íconos ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.3-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.7 3.2 2.5 3.5 5.2"/></g></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5"/></g></symbol>
+  </svg>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
