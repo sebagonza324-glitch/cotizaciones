@@ -10,7 +10,8 @@ HTML, CSS y JavaScript puros: se publica gratis en GitHub Pages.
 | `index.html` | La página completa |
 | `css/styles.css` | Diseño y versión para celular |
 | `js/main.js` | Menú, visor de capturas y formulario |
-| `assets/demo.gif` | **Placeholder**: reemplázalo por tu GIF (mismo nombre) |
+| `assets/demo.mp4` | Video del programa funcionando (se reproduce solo, sin sonido) |
+| `assets/demo-poster.jpg` | Imagen que se ve mientras carga el video |
 | `assets/captura-*.png` | Capturas del programa |
 | `assets/og-image.png` | Imagen que aparece al compartir el link por WhatsApp (1200×630) |
 | `assets/favicon.svg` | Ícono de la pestaña |
@@ -19,7 +20,7 @@ HTML, CSS y JavaScript puros: se publica gratis en GitHub Pages.
 
 1. ~~**Formspree**~~: listo, ya está configurado (`https://formspree.io/f/mdegvlkj`).
 2. ~~**Vista previa de WhatsApp**~~: listo, configurado para `https://sebagonza324-glitch.github.io/cotizaciones/`.
-3. **Demo**: reemplaza `assets/demo.gif` por tu grabación.
+3. ~~**Demo**~~: listo, video en `assets/demo.mp4`.
 
 ## Publicar en GitHub Pages
 

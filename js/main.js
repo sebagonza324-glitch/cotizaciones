@@ -40,6 +40,30 @@
     if (e.key === "Escape") setMenu(false);
   });
 
+  /* ---------- Video: se reproduce solo cuando está a la vista ---------- */
+  var video = document.querySelector(".demo-video");
+  if (video && "IntersectionObserver" in window) {
+    var pausadoPorUsuario = false;
+    video.addEventListener("pause", function () {
+      // Si la persona lo pausó con los controles, no volver a reproducirlo solo.
+      if (!video.dataset.autoPausa) pausadoPorUsuario = true;
+      delete video.dataset.autoPausa;
+    });
+    video.addEventListener("play", function () { pausadoPorUsuario = false; });
+
+    new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (e.isIntersecting && !pausadoPorUsuario) {
+          var p = video.play();
+          if (p && p.catch) p.catch(function () {});
+        } else if (!e.isIntersecting && !video.paused) {
+          video.dataset.autoPausa = "1";
+          video.pause();
+        }
+      });
+    }, { threshold: 0.4 }).observe(video);
+  }
+
   /* ---------- Visor de capturas ampliadas ---------- */
   var lightbox = document.getElementById("lightbox");
   if (lightbox && typeof lightbox.showModal === "function") {

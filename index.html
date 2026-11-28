@@ -156,14 +156,16 @@
         </header>
 
         <!--
-          VIDEO O GIF DE DEMOSTRACIÓN
-          Reemplaza el archivo assets/demo.gif por tu propio GIF (mismo nombre).
-          Si prefieres un video .mp4, cambia la etiqueta <img> por:
-          <video src="assets/demo.mp4" autoplay muted loop playsinline width="1200" height="750"></video>
+          VIDEO DE DEMOSTRACIÓN
+          assets/demo.mp4 = el video; assets/demo-poster.jpg = la imagen que se ve antes de que cargue.
+          El video empieza solo (sin sonido) cuando la persona llega a esta parte de la página.
         -->
         <div class="demo-frame">
           <div class="demo-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-          <img src="assets/demo.gif" alt="Demostración del programa generando una cotización en PDF" width="1200" height="750" loading="lazy">
+          <video class="demo-video" src="assets/demo.mp4" poster="assets/demo-poster.jpg"
+                 muted loop playsinline controls preload="none" width="1040" height="864"
+                 aria-label="Video: el programa completa los datos del cliente, agrega productos, genera la cotización en PDF y revisa errores">
+          </video>
         </div>
 
         <div class="shots">

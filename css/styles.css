@@ -352,7 +352,7 @@ p  { margin: 0 0 1em; }
 }
 .demo-bar { display: flex; gap: 7px; padding: 12px 14px; background: #E9EEF4; border-bottom: 1px solid var(--line); }
 .demo-bar span { width: 11px; height: 11px; border-radius: 50%; background: #C5CFDA; }
-.demo-frame img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: var(--white); }
+.demo-video { display: block; width: 100%; height: auto; aspect-ratio: 1040 / 864; background: var(--navy-900); }
 
 .shots { display: grid; grid-template-columns: 1fr; gap: 28px; }
 
