@@ -6,16 +6,16 @@
 
   <!-- ===== SEO básico ===== -->
   <title>Automatización de cotizaciones para pymes | Sebastián González</title>
-  <meta name="description" content="Deja de hacer cotizaciones a mano. Llenas los datos del cliente y los productos, y el programa genera la cotización en PDF con tu logo e IVA calculado, en segundos. Para ferreterías y pymes en Chile.">
+  <meta name="description" content="Deja de hacer cotizaciones a mano. El programa genera la cotización en PDF con tu logo e IVA calculado, en segundos. Además guarda cada corrección, te avisa si aceptan una cotización vencida y lleva la cuenta de la mercadería que falta. Para ferreterías y pymes en Chile.">
   <meta name="author" content="Sebastián González">
   <meta name="theme-color" content="#0F2A47">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
   <!--
     ===== Vista previa al compartir (WhatsApp, Facebook, LinkedIn) =====
-    IMPORTANTE: cuando publiques en GitHub Pages, reemplaza
-    "sebagonza324-glitch" por tu usuario de GitHub en las 3 líneas que dicen https://sebagonza324-glitch...
     WhatsApp necesita la dirección completa de la imagen para mostrar la vista previa.
+    Si algún día cambias la dirección de la página (por ejemplo, a un dominio .cl),
+    actualiza las 3 líneas que empiezan con https://sebagonza324-glitch.github.io/cotizaciones/
   -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CL">
@@ -23,7 +23,7 @@
   <meta property="og:title" content="¿Sigues haciendo cotizaciones a mano?">
   <meta property="og:description" content="De Excel a cotización en PDF en segundos: con tu logo, IVA calculado y sin errores. Para ferreterías y pymes en Chile.">
   <meta property="og:url" content="https://sebagonza324-glitch.github.io/cotizaciones/">
-  <meta property="og:image" content="https://sebagonza324-glitch.github.io/cotizaciones/assets/og-image.png">
+  <meta property="og:image" content="https://sebagonza324-glitch.github.io/cotizaciones/assets/og-image.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Cotización en PDF generada automáticamente">
@@ -52,8 +52,8 @@
       </button>
 
       <nav class="nav" id="menu">
-        <a href="#antes-despues">Antes y después</a>
         <a href="#demo">Cómo se ve</a>
+        <a href="#funciones">Funciones</a>
         <a href="#servicios">Otros servicios</a>
         <a href="#contacto">Contacto</a>
         <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina%20y%20me%20interesa%20automatizar%20mis%20cotizaciones" class="btn btn-wsp btn-sm" target="_blank" rel="noopener">WhatsApp</a>
@@ -88,7 +88,7 @@
 
         <div class="hero-visual">
           <figure class="doc-card">
-            <img src="assets/captura-pdf.png" alt="Ejemplo de cotización en PDF generada por el programa, con logo, tabla de productos y total con IVA" width="980" height="910">
+            <img src="assets/captura-pdf.png" alt="Ejemplo de cotización en PDF generada por el programa, con logo, número de versión, fecha de validez, tabla de productos y total con IVA" width="1000" height="893">
           </figure>
           <div class="chip chip-time">
             <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
@@ -120,7 +120,9 @@
               <li>Buscas cada precio en la lista y lo copias uno por uno</li>
               <li>Sacas el neto y el IVA con calculadora</li>
               <li>Un RUT o un código mal escrito se descubre cuando el cliente reclama</li>
-              <li>Después de cada venta, actualizas el stock a mano</li>
+              <li>Corriges una cotización encima de la anterior y ya no sabes qué precio le mandaste</li>
+              <li>El cliente acepta una cotización vieja y te enteras tarde de que el precio ya no corre</li>
+              <li>Lo que le debes a cada cliente cuando falta mercadería queda en un cuaderno o en la memoria</li>
               <li>Cada cotización queda con un formato distinto</li>
             </ul>
           </article>
@@ -138,7 +140,9 @@
               <li>Eliges el producto de una lista y el precio aparece solo</li>
               <li>Neto, IVA y total se calculan solos y siempre cuadran</li>
               <li>El programa revisa los datos y te dice qué corregir antes de enviar</li>
-              <li>Cuando el cliente acepta, el stock se descuenta solo</li>
+              <li>Cada corrección es una versión nueva; la original queda guardada tal como la enviaste</li>
+              <li>Si aceptan una cotización vencida, el programa te avisa antes de que te comprometas</li>
+              <li>Lo que falta queda anotado y se completa solo cuando llega la mercadería</li>
               <li>Todas salen iguales, con tu logo y tus condiciones de pago</li>
             </ul>
           </article>
@@ -152,7 +156,7 @@
         <header class="section-head">
           <p class="eyebrow">Cómo se ve</p>
           <h2>Míralo funcionando</h2>
-          <p>Un programa simple, con dos pestañas. Se abre con doble clic, como cualquier otro.</p>
+          <p>Un programa simple, con tres pestañas. Se abre con doble clic, como cualquier otro.</p>
         </header>
 
         <!--
@@ -163,49 +167,102 @@
         <div class="demo-frame">
           <div class="demo-bar" aria-hidden="true"><span></span><span></span><span></span></div>
           <video class="demo-video" src="assets/demo.mp4" poster="assets/demo-poster.jpg"
-                 muted loop playsinline controls preload="none" width="1040" height="864"
-                 aria-label="Video: el programa completa los datos del cliente, agrega productos, genera la cotización en PDF y revisa errores">
+                 muted loop playsinline controls preload="none" width="1200" height="910"
+                 aria-label="Video: una cotización corregida con una versión nueva, el aviso cuando el cliente acepta una versión vencida, una venta con mercadería faltante que se completa al llegar el pedido, y el PDF final">
           </video>
         </div>
 
         <div class="shots">
           <figure class="shot">
             <button class="shot-img" data-full="assets/captura-formulario.png" aria-label="Ampliar captura: completa solo lo del cliente">
-              <img src="assets/captura-formulario.png" alt="Pantalla del programa para crear una nueva cotización: datos del cliente y lista de productos con total" width="1040" height="760" loading="lazy">
+              <img src="assets/captura-formulario.png" alt="Pantalla del programa para crear una nueva cotización: datos del cliente, lista de productos, aviso de stock insuficiente y total" width="1200" height="780" loading="lazy">
               <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
             </button>
             <figcaption>
               <span class="step-num">1</span>
               <h3>Completa solo lo del cliente</h3>
-              <p>Si el cliente ya te compró, sus datos se completan solos. Los productos salen de tu inventario y el programa te avisa si no hay stock suficiente.</p>
+              <p>Si el cliente ya te compró, sus datos se completan solos. Los productos salen de tu inventario, eliges cuántos días vale la cotización y el programa te avisa si no hay stock suficiente.</p>
             </figcaption>
           </figure>
 
           <figure class="shot">
             <button class="shot-img" data-full="assets/captura-pdf.png" aria-label="Ampliar captura: el PDF sale listo para enviar">
-              <img src="assets/captura-pdf.png" alt="Cotización en PDF con logo de la empresa, detalle de productos, IVA y condiciones de pago" width="980" height="910" loading="lazy">
+              <img src="assets/captura-pdf.png" alt="Cotización en PDF con logo, número y versión, fecha de validez, detalle de productos, IVA y condiciones de pago" width="1000" height="893" loading="lazy">
               <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
             </button>
             <figcaption>
               <span class="step-num">2</span>
               <h3>El PDF sale listo para enviar</h3>
-              <p>Con tu logo, los datos de tu empresa, la fecha de validez, el IVA y tus condiciones de pago. No escribes nada a mano.</p>
+              <p>Con tu logo, los datos de tu empresa, el número de cotización, hasta cuándo vale, el IVA y tus condiciones de pago. No escribes nada a mano.</p>
             </figcaption>
           </figure>
 
           <figure class="shot">
-            <button class="shot-img" data-full="assets/captura-errores.png" aria-label="Ampliar captura: revisa errores antes de generar">
-              <img src="assets/captura-errores.png" alt="Pantalla con el resumen de cotizaciones procesadas y la lista de errores encontrados, indicando dónde está cada uno" width="1040" height="760" loading="lazy">
+            <button class="shot-img" data-full="assets/captura-errores.png" aria-label="Ampliar captura: revisa errores antes de enviar">
+              <img src="assets/captura-errores.png" alt="Pantalla con el resumen de cotizaciones procesadas y la lista de errores encontrados, indicando dónde está cada uno" width="1200" height="780" loading="lazy">
               <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
             </button>
             <figcaption>
               <span class="step-num">3</span>
               <h3>Revisa los errores antes de enviar</h3>
-              <p>Un RUT mal escrito, un producto que no existe o que no tiene stock: el programa te dice qué está mal, dónde está y cómo arreglarlo.</p>
+              <p>Un RUT mal escrito, un código que no existe o un producto sin precio: el programa te dice qué está mal, dónde está y cómo arreglarlo.</p>
             </figcaption>
           </figure>
         </div>
-        <p class="note">Las capturas usan datos de ejemplo. El programa se adapta a los productos, el logo y las condiciones de tu negocio.</p>
+      </div>
+    </section>
+
+    <!-- ===== 3b. Funciones nuevas ===== -->
+    <section class="section" id="funciones">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Después de enviar la cotización</p>
+          <h2>También te cuida lo que pasa después</h2>
+          <p>Una cotización no termina cuando la envías: el cliente pide cambios, los precios suben y a veces falta mercadería. Para eso el programa tiene tres funciones más.</p>
+        </header>
+
+        <div class="cards cards-3">
+          <article class="card feature">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></div>
+            <h3>Corrige sin perder lo que enviaste</h3>
+            <p class="feature-case"><strong>Pasa seguido:</strong> el cliente pide 10 sacos más, o el cemento subió de precio.</p>
+            <p>Creas una versión nueva de la misma cotización, con su propio PDF. La anterior queda guardada tal como la mandaste, con sus precios. Siempre sabes qué le ofreciste a cada cliente y cuándo.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg></div>
+            <h3>Que nadie te acepte un precio que ya no corre</h3>
+            <p class="feature-case"><strong>Pasa seguido:</strong> le cotizaste el cemento a $5.000, subió a $5.400 y el cliente vuelve dos semanas después diciendo «acepto».</p>
+            <p>Al anotar qué cotización aceptó, el programa revisa si sigue vigente. Si ya venció o mandaste una más nueva, te avisa y la deja apartada para que la revises antes de comprometerte.</p>
+          </article>
+
+          <article class="card feature">
+            <div class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg></div>
+            <h3>Vende aunque te falte mercadería, sin perder la cuenta</h3>
+            <p class="feature-case"><strong>Pasa seguido:</strong> te piden 6 taladros y tienes 4.</p>
+            <p>Al aceptar, el programa descuenta los 4 que tienes y anota que debes 2. Cuando llega el pedido, escribes cuántos llegaron: el inventario se actualiza y la cotización queda completa. Nunca descuenta dos veces.</p>
+          </article>
+        </div>
+
+        <div class="status-board">
+          <div class="status-text">
+            <h3>Sabes cómo va cada cotización sin preguntarle a nadie</h3>
+            <p>Todas tus cotizaciones aparecen en una sola pantalla, con un color según cómo va. Se pone al día sola: una cotización que venció ayer hoy ya aparece como vencida.</p>
+            <ul class="status-legend">
+              <li><span class="dot dot-green"></span>Aceptada por el cliente</li>
+              <li><span class="dot dot-blue"></span>Vigente, esperando respuesta</li>
+              <li><span class="dot dot-orange"></span>Aceptada, pero falta mercadería</li>
+              <li><span class="dot dot-amber"></span>Para revisar antes de confirmar</li>
+              <li><span class="dot dot-gray"></span>Vencida o reemplazada por una versión nueva</li>
+              <li><span class="dot dot-red"></span>Rechazada por el cliente</li>
+              <li><span class="dot dot-yellow"></span>Todavía sin PDF: tiene un error por corregir</li>
+            </ul>
+          </div>
+          <button class="shot-img status-img" data-full="assets/captura-registro.png" aria-label="Ampliar captura del registro de cotizaciones">
+            <img src="assets/captura-registro.png" alt="Registro de cotizaciones con filas de colores según su estado" width="1200" height="780" loading="lazy">
+            <span class="zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -295,6 +352,28 @@
             <p>Lo dejo funcionando en tu computador y te explico paso a paso, a ti y a tu equipo, hasta que lo usen con confianza.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ===== 6b. Otros rubros ===== -->
+    <section class="section section-tight" id="otros-negocios">
+      <div class="container">
+        <div class="other-business">
+          <div>
+            <h2>¿Tienes otro tipo de negocio?</h2>
+            <p>El programa se adapta a distribuidoras, talleres, librerías y cualquier empresa que haga cotizaciones. Escríbeme y vemos cómo adaptarlo.</p>
+            <ul class="rubros" aria-label="Algunos rubros">
+              <li>Distribuidoras</li>
+              <li>Talleres</li>
+              <li>Librerías</li>
+              <li>Y más</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/56972432307?text=Hola%20Sebasti%C3%A1n%2C%20vi%20tu%20p%C3%A1gina.%20Tengo%20otro%20tipo%20de%20negocio%20y%20quiero%20ver%20si%20el%20programa%20me%20sirve" class="btn btn-wsp btn-lg" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-wsp"></use></svg>
+            Escríbeme por WhatsApp
+          </a>
+        </div>
       </div>
     </section>
 
@@ -401,6 +480,9 @@
     <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
     <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.3-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.7 3.2 2.5 3.5 5.2"/></g></symbol>
     <symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></g></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-3"/><rect x="4" y="7" width="12" height="14" rx="1"/><path d="M7.5 12h5M7.5 16h3"/></g></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 21h4"/></g></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4.5l3.5 3.5V16h-8"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></g></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
     <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5"/></g></symbol>
   </svg>

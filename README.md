@@ -12,7 +12,7 @@ HTML, CSS y JavaScript puros: se publica gratis en GitHub Pages.
 | `js/main.js` | Menú, visor de capturas y formulario |
 | `assets/demo.mp4` | Video del programa funcionando (se reproduce solo, sin sonido) |
 | `assets/demo-poster.jpg` | Imagen que se ve mientras carga el video |
-| `assets/captura-*.png` | Capturas del programa |
+| `assets/captura-*.png` | Capturas del programa (formulario, PDF, errores y registro de cotizaciones) |
 | `assets/og-image.png` | Imagen que aparece al compartir el link por WhatsApp (1200×630) |
 | `assets/favicon.svg` | Ícono de la pestaña |
 
